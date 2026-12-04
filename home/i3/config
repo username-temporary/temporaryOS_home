@@ -15,7 +15,7 @@ floating_modifier $mod
 #################################
 # quick window rules
 #################################
-assign [class="easyeffects"] workspace 9
+assign [class="pavucontrol"] workspace 9
 assign [class="crosspipe"] workspace 9
 #################################
 # AUTOSTART
@@ -27,8 +27,8 @@ exec --no-startup-id /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
 exec --no-startup-id feh --bg-fill ~/Pictures/wallpaper.jpg
 exec --no-startup-id ~/.config/home-manager/home/random_wallpaper_i3
 exec --no-startup-id dunst
-exec --no-startup-id easyeffects
 exec --no-startup-id crosspipe
+exec --no-startup-id pavucontrol
 exec --no-startup-id xset -b # motherboard beep off 
 
 exec --no-startup-id steam -silent

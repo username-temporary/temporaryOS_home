@@ -14,7 +14,6 @@
     qbittorrent
     texliveFull
     zathura
-    easyeffects
     grim
     wl-clipboard-rs
     krita
@@ -27,8 +26,8 @@
     vim
     bash-completion
     tealdeer
-    
-
+    lxappearance
+    pavucontrol
   ];
   nix.gc={
     automatic=true;
@@ -46,6 +45,7 @@
 
         alias ls='ls --color=auto'
         alias grep='grep --color=auto'
+        alias pavucontrol='GTK_THEME=Adwaita:dark pavucontrol'
         export PS1="[\[\e[36m\]\u\[\e[m\]@\[\e[36m\]\h\[\e[m\]][\[\e[33m\]\@\[\e[m\]:\[\e[35m\]\w\[\e[m\]]\n"
       '';
     };
