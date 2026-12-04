@@ -22,13 +22,14 @@ assign [class="crosspipe"] workspace 9
 #################################
 
 exec --no-startup-id i3-msg "workspace 11; exec $terminal"
+exec --no-startup-id export GTK_THEME=Adwaita:dark
 exec --no-startup-id sh -c "i3-msg 'workspace 1; exec $terminal'"
 exec --no-startup-id /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
 exec --no-startup-id feh --bg-fill ~/Pictures/wallpaper.jpg
 exec --no-startup-id ~/.config/home-manager/home/random_wallpaper_i3
 exec --no-startup-id dunst
 exec --no-startup-id crosspipe
-exec --no-startup-id pavucontrol
+exec --no-startup-id GTK_THEME=Adwaita:dark pavucontrol
 exec --no-startup-id xset -b # motherboard beep off 
 
 exec --no-startup-id steam -silent
