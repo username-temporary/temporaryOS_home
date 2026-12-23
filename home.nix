@@ -10,6 +10,7 @@
   home.packages = with pkgs; [
     swaynotificationcenter
     wofi
+    rofi
     hyprpaper
     qbittorrent
     texliveFull
@@ -36,11 +37,11 @@
  #bashrc configuration
 #
 
-  programs={
-
-      bash={
+  programs = {
+    bash = {
       enable = true;
-      initExtra =''
+
+      initExtra = ''
         [[ $- != *i* ]] && return
 
         alias ls='ls --color=auto'
@@ -49,20 +50,27 @@
         export PS1="[\[\e[36m\]\u\[\e[m\]@\[\e[36m\]\h\[\e[m\]][\[\e[33m\]\@\[\e[m\]:\[\e[35m\]\w\[\e[m\]]\n"
       '';
     };
-      kitty={
-        enable=true;
-  
-        settings={
-          dynamic_background_opacity= "no";
-          background_opacity = "0.85";
-          background_blur="0";
-        };
+
+    kitty = {
+      enable = true;
+
+      settings = {
+        dynamic_background_opacity = "no";
+        background_opacity = "0.85";
+        background_blur = "0";
       };
+    };
+
+    rofi = {
+      enable = true;
+      theme = "Arc-Dark";
+    };
   };
-  #gtk dark mode
-  gtk= {
-    enable=true;
-    colorScheme="dark";
+
+  # GTK dark mode
+  gtk = {
+    enable = true;
+    colorScheme = "dark";
   };
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
   # plain files is through 'home.file'.
